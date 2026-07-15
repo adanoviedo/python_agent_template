@@ -1,0 +1,20 @@
+[project]
+name = "my-agent"
+version = "0.1.0"
+description = "Template for building AI agents on the Anthropic API"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic",
+    "pydantic-settings",
+    "requests",
+]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
